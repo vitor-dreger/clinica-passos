@@ -1,0 +1,35 @@
+﻿# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# Codex (sessões locais, não devem ir pro repo)
+.codex/projects/
+.codex/sessions/
+.codex/shell-snapshots/
+.codex/telemetry/
+.codex/file-history/
+.codex/backups/
+
+# Claude não é usado neste fork adaptado para Codex
+.claude/
+
+# Dependências
+node_modules/
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Drop zone do usuário (só o README vai versionado)
+dados/*
+!dados/README.md
+
+# Capturas locais de validação visual
+site/**/desktop*.png
+site/**/mobile.png
+site/**/contact-icons.png
+
