@@ -30,6 +30,6 @@ dados/*
 
 # Capturas locais de validação visual
 site/**/desktop*.png
-site/**/mobile.png
+site/**/mobile*.png
 site/**/contact-icons.png
-
+site/**/*check.png

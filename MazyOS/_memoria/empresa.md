@@ -51,3 +51,7 @@ Lead atual: Clinica Passos, em Campinas-SP. Oportunidade identificada: a clinica
 tem marca, servicos, prova social e autoridade, mas aparenta ter presenca
 digital desorganizada, site fora do ar, Instagram pouco ativo e Google Meu
 Negocio a validar/melhorar.
+
+Entrega demonstravel atual: diagnostico, proposta consultiva e landing page
+premium em `site/clinica-passos/`, criada para mostrar como a presenca digital
+da Clinica Passos poderia ficar mais clara, confiavel e orientada a agendamento.

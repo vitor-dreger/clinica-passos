@@ -21,9 +21,9 @@
 
 ## Tipografia
 
-- **Titulos e destaques:** serifada elegante ou display sofisticada
+- **Titulos e destaques:** Marcellus ou serifada elegante/display sofisticada
 
-- **Corpo, subtitulos e botoes:** sans-serif limpa e legivel
+- **Corpo, subtitulos e botoes:** Manrope ou sans-serif limpa e legivel
 
 - **Peso do titulo:** medio/semibold, com bastante respiro
 
@@ -43,6 +43,8 @@ fotografia humana com tratamento editorial.
 - Bordas: finas, discretas, com baixa opacidade
 - Border-radius dos cards: 8px a 14px
 - Botoes: claros, diretos, com CTA para WhatsApp/agendamento
+- Icones: usar WhatsApp e Instagram apenas como apoio funcional em CTAs e links
+- Favicon: usar a logo da Clinica Passos na aba do navegador
 - Sombras: sutis, apenas para profundidade
 
 ---

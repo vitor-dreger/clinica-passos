@@ -2,14 +2,14 @@
 
 ## Fase
 
-Prospeccao consultiva e construcao de uma primeira abordagem para a Clinica
-Passos.
+Prospeccao consultiva com diagnostico e landing page demonstravel ja criados
+para a Clinica Passos.
 
 ## Prioridade principal
 
-Mapear os gargalos digitais da Clinica Passos e criar uma entrega inicial que
-gere percepcao de valor: diagnostico claro + proposta + landing page/site de
-apresentacao.
+Refinar a landing page e transformar o diagnostico em uma abordagem comercial
+convincente para o Lucas/Clinica Passos, conectando reputacao existente com
+presenca digital mais clara, premium e orientada a WhatsApp.
 
 ## O que pode esperar
 
@@ -25,5 +25,5 @@ fraca.
 
 ## Proxima decisao
 
-Depois de organizar o diagnostico, criar uma landing page/prototipo para
-apresentar ao dono da clinica como seria uma presenca digital mais forte.
+Depois de refinar a landing page, preparar a apresentacao/proposta de abordagem
+para o dono da clinica e decidir o melhor formato de envio ou demonstracao.

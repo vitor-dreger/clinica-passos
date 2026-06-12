@@ -97,6 +97,8 @@ Quando o usuario pedir uma skill nova:
 - `dados/` - arquivos de entrada para analise
 - `saidas/` - outputs pontuais, emails, documentos e resumos
 - `.codex/skills/` - skills locais deste workspace
+- `.agents/` - skills e criterios auxiliares de agentes, como Impeccable para
+  design, polimento e validacao visual
 
 ## Regras
 
